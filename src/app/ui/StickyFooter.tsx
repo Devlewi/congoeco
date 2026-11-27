@@ -29,12 +29,12 @@ const StickyFooter = ({ isVisible }: StickyFooterProps) => {
       <div className={Styles.footerContent}>
         <center>
           {isMobile ? (
-            <ins data-revive-zoneid="233" data-revive-id="97f3bbebf0ebdc5eed163b8fac6171c8" />
+            <ins data-revive-zoneid="344" data-revive-id="16a6633e0a24be5cdd88d46adf91ea32" />
           ) : (
-            <ins data-revive-zoneid="232" data-revive-id="97f3bbebf0ebdc5eed163b8fac6171c8" />
+            <ins data-revive-zoneid="342" data-revive-id="16a6633e0a24be5cdd88d46adf91ea32" />
           )}
 
-          <script async src="//client.cynomedia-africa.com/www/delivery/asyncjs.php"></script>
+          <script async src="//adserver.cynomedia.com/www/delivery/asyncjs.php"></script>
 
           <button
             onClick={() => setVisible(false)}

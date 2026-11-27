@@ -45,7 +45,7 @@ const EspacePub1: React.FC = () => {
             <iframe
               id="aa9b8ba7"
               name="aa9b8ba7"
-              src={`https://adserver.cynomedia.com/www/delivery/afr.php?zoneid=2581111&cb=${cb}`}
+              src={`https://adserver.cynomedia.com/www/delivery/afr.php?zoneid=345&cb=${cb}`}
               frameBorder="0"
               scrolling="no"
               width="336"
@@ -57,7 +57,7 @@ const EspacePub1: React.FC = () => {
             <iframe
               id="a031b91f"
               name="a031b91f"
-              src={`https://adserver.cynomedia.com/www/delivery/afr.php?zoneid=2571111&cb=${cb}`}
+              src={`https://adserver.cynomedia.com/www/delivery/afr.php?zoneid=346&cb=${cb}`}
               frameBorder="0"
               scrolling="no"
               width="970"
